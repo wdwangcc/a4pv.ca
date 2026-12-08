@@ -3,15 +3,15 @@ import Section from "@/components/Section";
 import Card from "@/components/Card";
 
 export const metadata: Metadata = {
-  title: "About | A4PV",
+  title: "About | Action for Public Voice",
 };
 
 export default function AboutPage() {
   return (
     <>
-      <Section eyebrow="Who we are" title="About A4PV">
+      <Section eyebrow="Who we are" title="About Action for Public Voice">
         <p className="max-w-2xl text-foreground/70">
-          A4PV was founded to address unmet needs in our community through direct
+          Action for Public Voice (APV) was founded to address unmet needs in our community through direct
           service, education, and advocacy. We believe lasting change happens when
           neighbors, volunteers, and local organizations work together.
         </p>

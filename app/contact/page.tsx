@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Section from "@/components/Section";
 
 export const metadata: Metadata = {
-  title: "Contact | A4PV",
+  title: "Contact | Action for Public Voice",
 };
 
 export default function ContactPage() {

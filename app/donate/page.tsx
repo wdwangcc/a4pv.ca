@@ -3,7 +3,7 @@ import Section from "@/components/Section";
 import Card from "@/components/Card";
 
 export const metadata: Metadata = {
-  title: "Donate | A4PV",
+  title: "Donate | Action for Public Voice",
 };
 
 export default function DonatePage() {

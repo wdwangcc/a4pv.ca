@@ -15,8 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "A4PV",
-  description: "A4PV is a non-profit organization dedicated to serving our community.",
+  title: "Action for Public Voice",
+  description:
+    "Action for Public Voice (APV) is a non-profit organization dedicated to serving our community.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

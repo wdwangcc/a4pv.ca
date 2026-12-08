@@ -13,7 +13,7 @@ export default function Home() {
           Building a stronger, more connected community
         </h1>
         <p className="mx-auto mb-8 max-w-2xl text-lg text-foreground/70">
-          A4PV partners with local residents, volunteers, and donors to deliver programs
+          Action for Public Voice partners with local residents, volunteers, and donors to deliver programs
           that create lasting, positive change where it&apos;s needed most.
         </p>
         <div className="flex justify-center gap-4">

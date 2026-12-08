@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const NAV_LINKS = [
@@ -11,8 +12,8 @@ export default function Header() {
   return (
     <header className="border-b border-black/10 bg-background">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-        <Link href="/" className="text-lg font-semibold tracking-tight">
-          A4PV
+        <Link href="/" className="flex items-center gap-2">
+          <Image src="/logo.png" alt="Action for Public Voice" width={160} height={89} priority />
         </Link>
         <nav className="flex items-center gap-6 text-sm">
           {NAV_LINKS.map((link) => (

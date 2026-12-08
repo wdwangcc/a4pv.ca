@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Section from "@/components/Section";
 
 export const metadata: Metadata = {
-  title: "News | A4PV",
+  title: "News | Action for Public Voice",
 };
 
 const POSTS = [
