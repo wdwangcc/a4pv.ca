@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Section from "@/components/Section";
 
 export const metadata: Metadata = {
@@ -6,6 +7,13 @@ export const metadata: Metadata = {
 };
 
 const POSTS = [
+  {
+    title: "Justice for Jacky Liang: timeline, vigil, and how to help",
+    date: "2026-12-08",
+    excerpt:
+      "Our community hub on the killing of Jacky Jie Cai Liang — background, a sourced timeline, our Dec 12 Richmond vigil, and verified ways to get involved.",
+    href: "/jacky-liang",
+  },
   {
     title: "Welcome to our new website",
     date: "2026-01-01",
@@ -25,7 +33,15 @@ export default function NewsPage() {
         {POSTS.map((post) => (
           <article key={post.title} className="border-b border-black/10 pb-8">
             <p className="mb-1 text-sm text-foreground/50">{post.date}</p>
-            <h3 className="mb-2 text-xl font-semibold">{post.title}</h3>
+            <h3 className="mb-2 text-xl font-semibold">
+              {post.href ? (
+                <Link href={post.href} className="hover:underline">
+                  {post.title}
+                </Link>
+              ) : (
+                post.title
+              )}
+            </h3>
             <p className="text-foreground/70">{post.excerpt}</p>
           </article>
         ))}

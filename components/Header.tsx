@@ -4,6 +4,7 @@ import Link from "next/link";
 const NAV_LINKS = [
   { href: "/about", label: "About" },
   { href: "/programs", label: "Programs" },
+  { href: "/jacky-liang", label: "Justice for Jacky Liang" },
   { href: "/news", label: "News" },
   { href: "/contact", label: "Contact" },
 ];

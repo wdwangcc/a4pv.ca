@@ -5,6 +5,14 @@ import Card from "@/components/Card";
 export default function Home() {
   return (
     <>
+      <Link
+        href="/jacky-liang"
+        className="block bg-foreground px-6 py-3 text-center text-sm font-medium text-background transition hover:opacity-90"
+      >
+        Upcoming: Candlelight Memorial &amp; Solidarity Vigil for Jacky Liang &middot;
+        Sat Dec 12, 3&ndash;5 PM, Richmond Public Library Plaza &middot; Learn more →
+      </Link>
+
       <section className="mx-auto max-w-5xl px-6 py-24 text-center">
         <p className="mb-4 text-sm font-semibold uppercase tracking-wide text-foreground/50">
           A non-profit organization
