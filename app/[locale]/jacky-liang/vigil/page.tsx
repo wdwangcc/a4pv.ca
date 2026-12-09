@@ -131,7 +131,7 @@ export default async function JackyLiangVigilPage({
 
         <Section eyebrow="主办方" title="主办与支持单位">
           <p className="max-w-2xl text-foreground/70">
-            民声行动会，联合社区媒体及合作团体共同主办，包括酷天新闻、乐活网（Lahoo.ca）及雪雁传媒，以及其他社区团体。
+            民声行动会，联合社区媒体及合作团体共同主办，包括酷天新闻、乐活网（Lahoo.ca）、雪雁传媒及加拿大社区联盟，以及其他社区团体。
           </p>
         </Section>
       </>
@@ -248,8 +248,8 @@ export default async function JackyLiangVigilPage({
       <Section eyebrow="Organized by" title="Hosted & Supported By">
         <p className="max-w-2xl text-foreground/70">
           Action for Public Voice, together with community media and organization
-          partners including Cool News, Lahoo.ca, and SG Media, among other community
-          groups.
+          partners including Cool News, Lahoo.ca, SG Media, and the Canadian
+          Community Alliance, among other community groups.
         </p>
       </Section>
     </>
