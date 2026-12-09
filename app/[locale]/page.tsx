@@ -38,13 +38,13 @@ export default async function Home({
       <>
         <Link
           href={`/${locale}/jacky-liang`}
-          className="block bg-primary px-6 py-3 text-center text-sm font-medium text-white transition hover:bg-primary-dark"
+          className="block bg-primary px-4 py-3 text-center text-sm font-medium text-white transition hover:bg-primary-dark sm:px-6"
         >
           近期活动：为梁杰财举行的烛光悼念与声援活动 &middot;
           12月12日（周六）下午3&ndash;5点，列治文图书馆广场 &middot; 了解详情 →
         </Link>
 
-        <section className="mx-auto max-w-5xl px-6 py-24 text-center">
+        <section className="mx-auto max-w-5xl px-4 py-16 text-center sm:px-6 sm:py-24">
           <p className="mb-4 text-sm font-semibold uppercase tracking-wide text-foreground/50">
             民声行动会 &middot; 非营利社区公民组织
           </p>
@@ -100,13 +100,13 @@ export default async function Home({
     <>
       <Link
         href={`/${locale}/jacky-liang`}
-        className="block bg-primary px-6 py-3 text-center text-sm font-medium text-white transition hover:bg-primary-dark"
+        className="block bg-primary px-4 py-3 text-center text-sm font-medium text-white transition hover:bg-primary-dark sm:px-6"
       >
         Upcoming: Candlelight Memorial &amp; Solidarity Vigil for Jacky Liang &middot;
         Sat Dec 12, 3&ndash;5 PM, Richmond Public Library Plaza &middot; Learn more →
       </Link>
 
-      <section className="mx-auto max-w-5xl px-6 py-24 text-center">
+      <section className="mx-auto max-w-5xl px-4 py-16 text-center sm:px-6 sm:py-24">
         <p className="mb-4 text-sm font-semibold uppercase tracking-wide text-foreground/50">
           A non-profit civic organization
         </p>

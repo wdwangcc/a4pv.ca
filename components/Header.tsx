@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ui, type Locale } from "@/lib/i18n";
 import LangSwitch from "@/components/LangSwitch";
+import MobileNav from "@/components/MobileNav";
 
 export default function Header({ locale }: { locale: Locale }) {
   const t = ui[locale];
@@ -15,12 +16,20 @@ export default function Header({ locale }: { locale: Locale }) {
   ];
 
   return (
-    <header className="border-b-2 border-accent bg-background">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-4">
-        <Link href={`/${locale}`} className="flex items-center gap-2">
-          <Image src="/logo.png" alt="Action for Public Voice" width={160} height={89} priority />
+    <header className="relative border-b-2 border-accent bg-background">
+      <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3 sm:px-6 sm:py-4">
+        <Link href={`/${locale}`} className="flex shrink-0 items-center gap-2">
+          <Image
+            src="/logo.png"
+            alt="Action for Public Voice"
+            width={160}
+            height={89}
+            priority
+            className="h-auto w-28 sm:w-36"
+          />
         </Link>
-        <nav className="flex flex-wrap items-center gap-6 text-sm">
+
+        <nav className="hidden flex-wrap items-center gap-6 text-sm md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -38,6 +47,14 @@ export default function Header({ locale }: { locale: Locale }) {
           </Link>
           <LangSwitch locale={locale} label={t.langSwitch} />
         </nav>
+
+        <MobileNav
+          locale={locale}
+          navLinks={navLinks}
+          donateHref={`/${locale}/donate`}
+          donateLabel={t.nav.donate}
+          langLabel={t.langSwitch}
+        />
       </div>
     </header>
   );

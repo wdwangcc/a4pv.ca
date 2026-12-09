@@ -40,7 +40,7 @@ export default async function JackyLiangTopicPage({
       <>
         <TopicNav locale={locale} active={base} />
 
-        <section className="mx-auto max-w-5xl px-6 pt-12 pb-6 text-center">
+        <section className="mx-auto max-w-5xl px-4 pt-10 pb-6 text-center sm:px-6 sm:pt-12">
           <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-foreground/50">
             专题
           </p>
@@ -119,7 +119,7 @@ export default async function JackyLiangTopicPage({
     <>
       <TopicNav locale={locale} active={base} />
 
-      <section className="mx-auto max-w-5xl px-6 pt-12 pb-6 text-center">
+      <section className="mx-auto max-w-5xl px-4 pt-10 pb-6 text-center sm:px-6 sm:pt-12">
         <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-foreground/50">
           Special Topic
         </p>

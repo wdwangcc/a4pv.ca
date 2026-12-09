@@ -43,7 +43,7 @@ export default async function JackyLiangVigilPage({
       <>
         <TopicNav locale={locale} active={`${base}/vigil`} />
 
-        <section className="mx-auto max-w-5xl px-6 pt-12 pb-6 text-center">
+        <section className="mx-auto max-w-5xl px-4 pt-10 pb-6 text-center sm:px-6 sm:pt-12">
           <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-foreground/50">
             社区活动
           </p>
@@ -61,7 +61,7 @@ export default async function JackyLiangVigilPage({
             alt="活动海报：为梁杰财伸张正义，拒绝暴力 — 烛光悼念与声援活动"
             width={1012}
             height={1555}
-            className="w-full rounded-2xl border border-black/10"
+            className="h-auto w-full rounded-2xl border border-black/10"
             priority
           />
         </div>
@@ -142,7 +142,7 @@ export default async function JackyLiangVigilPage({
     <>
       <TopicNav locale={locale} active={`${base}/vigil`} />
 
-      <section className="mx-auto max-w-5xl px-6 pt-12 pb-6 text-center">
+      <section className="mx-auto max-w-5xl px-4 pt-10 pb-6 text-center sm:px-6 sm:pt-12">
         <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-foreground/50">
           Community Event
         </p>
@@ -160,7 +160,7 @@ export default async function JackyLiangVigilPage({
           alt="Event poster: Justice for Jacky Liang, Say No to Violence — Candlelight Memorial & Solidarity Vigil"
           width={1012}
           height={1555}
-          className="w-full rounded-2xl border border-black/10"
+          className="h-auto w-full rounded-2xl border border-black/10"
           priority
         />
       </div>
