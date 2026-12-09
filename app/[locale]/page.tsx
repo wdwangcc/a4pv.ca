@@ -108,7 +108,7 @@ export default async function Home({
 
       <section className="mx-auto max-w-5xl px-6 py-24 text-center">
         <p className="mb-4 text-sm font-semibold uppercase tracking-wide text-foreground/50">
-          民声行动会 &middot; A non-profit civic organization
+          A non-profit civic organization
         </p>
         <h1 className="mb-6 text-4xl font-bold tracking-tight sm:text-5xl">
           Turning Voices into Action
@@ -116,7 +116,7 @@ export default async function Home({
         <p className="mx-auto mb-8 max-w-2xl text-lg text-foreground/70">
           Action for Public Voice gathers public voice, earns trust, and works
           together with residents to build a community with warmth, strength, and
-          responsibility &mdash; 汇聚民声，赢得信任，齐心协力，共建社区。
+          responsibility.
         </p>
         <div className="flex justify-center gap-4">
           <Link
@@ -136,15 +136,15 @@ export default async function Home({
 
       <Section eyebrow="What we do" title="Our Main Work">
         <div className="grid gap-6 sm:grid-cols-3">
-          <Card title="爱心互助 Mutual Aid">
+          <Card title="Mutual Aid">
             Helping members with real difficulties, and organizing support when
             members face injustice.
           </Card>
-          <Card title="社区之声 Community Voice">
+          <Card title="Community Voice">
             Collecting residents&apos; concerns and bringing important issues to
             government.
           </Card>
-          <Card title="市政之窗 Civic Watch">
+          <Card title="Civic Watch">
             Tracking issues until government responds, and tracking elected
             officials&apos; and candidates&apos; records.
           </Card>

@@ -73,16 +73,15 @@ export default async function AboutPage({
     <>
       <Section eyebrow="Who we are" title="About Action for Public Voice">
         <p className="max-w-2xl text-foreground/70">
-          民声行动会 Action for Public Voice Association (APV) is an independent,
-          non-profit community civic organization. Our purpose (宗旨) is to gather
-          public voice, earn trust, and work together to build community &mdash;{" "}
-          <span className="italic">汇聚民声，赢得信任，齐心协力，共建社区</span>. Our
-          vision (愿景) is a community with warmth, strength, and a sense of
-          responsibility. Our motto: Turning Voices into Action &middot; 汇聚民声，付诸行动.
+          Action for Public Voice Association (APV) is an independent, non-profit
+          community civic organization. Our purpose is to gather public voice, earn
+          trust, and work together to build community. Our vision is a community
+          with warmth, strength, and a sense of responsibility. Our motto: Turning
+          Voices into Action.
         </p>
       </Section>
 
-      <Section eyebrow="Our position &middot; 立场" title="Independent & Rooted in Canada">
+      <Section eyebrow="Our position" title="Independent & Rooted in Canada">
         <p className="max-w-2xl text-foreground/70">
           APV is not affiliated with or controlled by any political party, government,
           or foreign organization, though we may work with like-minded Canadian
@@ -95,20 +94,20 @@ export default async function AboutPage({
         </p>
       </Section>
 
-      <Section eyebrow="Core values &middot; 核心价值" title="What Guides Us">
+      <Section eyebrow="Core values" title="What Guides Us">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <Card title="行动 Action">
+          <Card title="Action">
             Actions speak louder than words &mdash; once we agree with our charter, we
             act on it.
           </Card>
-          <Card title="包容 Inclusion">
+          <Card title="Inclusion">
             We seek common ground, respect differences, and don&apos;t let
             disagreement break community ties.
           </Card>
-          <Card title="正义 Justice">
+          <Card title="Justice">
             We stand up in the face of injustice and work to uphold fairness.
           </Card>
-          <Card title="责任 Responsibility">
+          <Card title="Responsibility">
             We take ownership, act proactively, and hold ourselves accountable to our
             community and members.
           </Card>
@@ -117,9 +116,9 @@ export default async function AboutPage({
 
       <Section eyebrow="Our charter" title="Governed by Our Charter">
         <p className="max-w-2xl text-foreground/70">
-          APV is governed by our founding charter (纲领) &mdash; adopted December 2,
-          2026 &mdash; which sets out our mission, values, main areas of work, and how
-          we govern ourselves collectively, without depending on any one individual.{" "}
+          APV is governed by our founding charter &mdash; adopted December 2, 2026
+          &mdash; which sets out our mission, values, main areas of work, and how we
+          govern ourselves collectively, without depending on any one individual.{" "}
           <Link href={`/${locale}/about/constitution`} className="font-medium text-primary underline">
             Read a summary of our charter →
           </Link>
@@ -128,10 +127,9 @@ export default async function AboutPage({
 
       <Section eyebrow="Our people" title="Team">
         <p className="max-w-2xl text-foreground/70">
-          Our association is led by a Standing Executive Committee (常务理事会) under
-          a Board of Directors (理事会) elected by the general membership, with
-          leadership terms and succession planning built into our governance. Team
-          bios coming soon.
+          Our association is led by a Standing Executive Committee under a Board of
+          Directors elected by the general membership, with leadership terms and
+          succession planning built into our governance. Team bios coming soon.
         </p>
       </Section>
     </>

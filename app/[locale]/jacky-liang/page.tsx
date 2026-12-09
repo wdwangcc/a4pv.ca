@@ -121,14 +121,11 @@ export default async function JackyLiangTopicPage({
 
       <section className="mx-auto max-w-5xl px-6 pt-12 pb-6 text-center">
         <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-foreground/50">
-          Special Topic &middot; 专题
+          Special Topic
         </p>
-        <h1 className="mb-3 text-3xl font-bold tracking-tight sm:text-4xl">
-          为梁杰财伸张正义，拒绝暴力
-        </h1>
-        <h2 className="mb-4 text-xl font-semibold text-foreground/80 sm:text-2xl">
+        <h1 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl">
           Justice for Jacky Liang &middot; Say No to Violence
-        </h2>
+        </h1>
         <p className="mx-auto max-w-2xl text-foreground/70">
           A community hub tracking the case, organizing our local response, and
           pointing to verified ways to help &mdash; maintained by Action for Public
@@ -139,7 +136,7 @@ export default async function JackyLiangTopicPage({
       <Section eyebrow="Background" title="What Happened">
         <div className="max-w-2xl space-y-4 text-foreground/70">
           <p>
-            Jacky Jie Cai Liang (梁杰财), 42, a chef from Enping, Guangdong who had
+            Jacky Jie Cai Liang, 42, a chef from Enping, Guangdong who had
             moved to New York City to support his family, was attacked on a Brooklyn
             subway train and at the Fort Hamilton Parkway station on the evening of
             November 25, 2026, after a hat was reportedly knocked off his head. He

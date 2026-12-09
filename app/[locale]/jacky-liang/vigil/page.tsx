@@ -144,16 +144,13 @@ export default async function JackyLiangVigilPage({
 
       <section className="mx-auto max-w-5xl px-6 pt-12 pb-6 text-center">
         <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-foreground/50">
-          Community Event &middot; 社区活动
+          Community Event
         </p>
-        <h1 className="mb-3 text-3xl font-bold tracking-tight sm:text-4xl">
-          为梁杰财伸张正义，拒绝暴力
-        </h1>
-        <h2 className="mb-4 text-xl font-semibold text-foreground/80 sm:text-2xl">
+        <h1 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl">
           Justice for Jacky Liang &middot; Say No to Violence
-        </h2>
+        </h1>
         <p className="mx-auto max-w-2xl text-foreground/70">
-          悼念不幸逝去的同胞 &mdash; Candlelight Memorial &amp; Solidarity Vigil
+          Candlelight Memorial &amp; Solidarity Vigil
         </p>
       </section>
 
@@ -168,14 +165,14 @@ export default async function JackyLiangVigilPage({
         />
       </div>
 
-      <Section eyebrow="Event details &middot; 活动详情" title="When & Where">
+      <Section eyebrow="Event details" title="When & Where">
         <div className="grid gap-6 sm:grid-cols-2">
-          <Card title="时间 / Date & Time">
+          <Card title="Date & Time">
             Saturday, December 12, 2026
             <br />
             3:00 PM &ndash; 5:00 PM (tentative, subject to change)
           </Card>
-          <Card title="地点 / Location">
+          <Card title="Location">
             Richmond Public Library Plaza
             <br />
             7700 Minoru Gate, Richmond, BC V6Y 1R8
@@ -192,12 +189,10 @@ export default async function JackyLiangVigilPage({
         </div>
 
         <div className="mt-6 grid gap-6 sm:grid-cols-2">
-          <Card title="活动形式 / Program">
+          <Card title="Program">
             Candlelight vigil &middot; speeches &middot; community solidarity.
-            <br />
-            烛光悼念 &middot; 致辞发言 &middot; 社区声援
           </Card>
-          <Card title="参与方式 / How to Join">
+          <Card title="How to Join">
             This is a peaceful, stationary gathering &mdash; no march. Please bring an
             LED electronic candle. Scan the QR code on the event poster above to join
             the event discussion group for live updates.
@@ -205,10 +200,10 @@ export default async function JackyLiangVigilPage({
         </div>
       </Section>
 
-      <Section eyebrow="Background &middot; 事件背景" title="What Happened">
+      <Section eyebrow="Background" title="What Happened">
         <div className="max-w-2xl space-y-4 text-foreground/70">
           <p>
-            Jacky Jie Cai Liang (梁杰财), 42, a chef from Enping, Guangdong who had
+            Jacky Jie Cai Liang, 42, a chef from Enping, Guangdong who had
             moved to New York City to support his family, was attacked on a Brooklyn
             subway train and at the Fort Hamilton Parkway station on the evening of
             November 25, 2026. He died from his injuries at Maimonides Medical Center
@@ -252,9 +247,9 @@ export default async function JackyLiangVigilPage({
 
       <Section eyebrow="Organized by" title="Hosted & Supported By">
         <p className="max-w-2xl text-foreground/70">
-          Action for Public Voice (民声行动会), together with community media and
-          organization partners including Cool News (酷天新闻), Lahoo.ca (乐活网), and
-          SG Media (雪雁传媒), among other community groups.
+          Action for Public Voice, together with community media and organization
+          partners including Cool News, Lahoo.ca, and SG Media, among other community
+          groups.
         </p>
       </Section>
     </>

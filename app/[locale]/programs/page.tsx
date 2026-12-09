@@ -52,26 +52,26 @@ export default async function ProgramsPage({
     <Section eyebrow="What we do" title="Our Main Work">
       <p className="mb-8 max-w-2xl text-foreground/70">
         Mutual aid builds trust; trust builds public opinion; public opinion builds
-        power &mdash; 有互助才有信任，有信任才有民意，有民意才有力量.
+        power.
       </p>
       <div className="grid gap-6 sm:grid-cols-2">
-        <Card title="1. 爱心互助 Mutual Aid">
+        <Card title="1. Mutual Aid">
           Helping member residents with real difficulties, within our means; and
           organizing support when members face injustice.
         </Card>
-        <Card title="2. 社区之声 Community Voice">
+        <Card title="2. Community Voice">
           Collecting residents&apos; concerns and bringing important issues to
           government.
         </Card>
-        <Card title="3. 市政之窗 Civic Watch">
+        <Card title="3. Civic Watch">
           Tracking issues until government responds; tracking elected officials&apos;
           and candidates&apos; records and promises as a reference for elections.
         </Card>
-        <Card title="4. 社区活动 Community Activities">
+        <Card title="4. Community Activities">
           Public-benefit activities, community service, neighborhood gatherings,
-          cultural exchange, and public forums (百家讲坛).
+          cultural exchange, and public forums.
         </Card>
-        <Card title="5. 人才培养与接力 Talent & Succession">
+        <Card title="5. Talent & Succession">
           Discovering talent through mutual aid, developing it through action, and
           putting it forward in elections &mdash; helping members understand local
           political institutions and public affairs.
