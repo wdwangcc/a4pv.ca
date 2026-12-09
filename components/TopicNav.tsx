@@ -1,17 +1,35 @@
 import Link from "next/link";
+import type { Locale } from "@/lib/i18n";
 
-const TABS = [
-  { href: "/jacky-liang", label: "Overview" },
-  { href: "/jacky-liang/timeline", label: "Timeline" },
-  { href: "/jacky-liang/vigil", label: "Vigil Event" },
-  { href: "/jacky-liang/get-involved", label: "Get Involved" },
-];
+const LABELS: Record<Locale, { overview: string; timeline: string; vigil: string; getInvolved: string }> = {
+  en: {
+    overview: "Overview",
+    timeline: "Timeline",
+    vigil: "Vigil Event",
+    getInvolved: "Get Involved",
+  },
+  zh: {
+    overview: "概述",
+    timeline: "事件时间线",
+    vigil: "烛光悼念活动",
+    getInvolved: "参与方式",
+  },
+};
 
-export default function TopicNav({ active }: { active: string }) {
+export default function TopicNav({ locale, active }: { locale: Locale; active: string }) {
+  const t = LABELS[locale];
+  const base = `/${locale}/jacky-liang`;
+  const tabs = [
+    { href: base, label: t.overview },
+    { href: `${base}/timeline`, label: t.timeline },
+    { href: `${base}/vigil`, label: t.vigil },
+    { href: `${base}/get-involved`, label: t.getInvolved },
+  ];
+
   return (
     <div className="border-b border-black/10 bg-black/[0.02]">
       <nav className="mx-auto flex max-w-5xl gap-6 overflow-x-auto px-6 py-3 text-sm">
-        {TABS.map((tab) => (
+        {tabs.map((tab) => (
           <Link
             key={tab.href}
             href={tab.href}
