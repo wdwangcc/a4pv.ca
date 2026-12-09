@@ -1,5 +1,5 @@
 ---
-name: zh-i18n-sync
+name: i18n-sync
 description: Use this skill whenever adding, editing, or removing visible content on this site — a page's text, a new page/route, nav or footer links, card/section copy, metadata titles/descriptions, or image alt text. It keeps the English (en) and Chinese (zh) versions in sync, since this is a bilingual site with no separate "content missing a translation" state allowed. Trigger on any change under app/[locale]/**, components/Header.tsx, components/Footer.tsx, components/TopicNav.tsx, or lib/i18n.ts.
 ---
 
