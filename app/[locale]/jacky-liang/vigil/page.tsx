@@ -82,7 +82,7 @@ export default async function JackyLiangVigilPage({
                 href={MAPS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-medium underline"
+                className="font-medium text-primary underline"
               >
                 获取路线
               </a>
@@ -184,7 +184,7 @@ export default async function JackyLiangVigilPage({
               href={MAPS_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-medium underline"
+              className="font-medium text-primary underline"
             >
               Get directions
             </a>

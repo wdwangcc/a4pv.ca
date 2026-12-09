@@ -40,13 +40,13 @@ export default async function GetInvolvedPage({
           <div className="grid gap-6 sm:grid-cols-2">
             <Card title="参加悼念活动">
               参加12月12日（周六）下午3-5点在列治文图书馆广场举行的烛光悼念与声援活动，请携带LED电子蜡烛。{" "}
-              <Link href={`${base}/vigil`} className="font-medium underline">
+              <Link href={`${base}/vigil`} className="font-medium text-primary underline">
                 查看活动详情 →
               </Link>
             </Card>
             <Card title="传播经核实的信息">
               类似事件发生后谣言容易快速传播。请分享本站{" "}
-              <Link href={`${base}/timeline`} className="font-medium underline">
+              <Link href={`${base}/timeline`} className="font-medium text-primary underline">
                 有据可查的时间线
               </Link>
               ，而非未经证实的帖子，转发前务必与原始新闻报道核实。
@@ -57,7 +57,7 @@ export default async function GetInvolvedPage({
             </Card>
             <Card title="联系官员">
               多位民选官员已就此案公开表态。如果您希望看到调查和起诉程序公开、透明、公正地进行，可考虑致信您本地及省/州级代表表达这一诉求。{" "}
-              <Link href={`/${locale}/contact`} className="font-medium underline">
+              <Link href={`/${locale}/contact`} className="font-medium text-primary underline">
                 联系我们
               </Link>
               ，如需帮助寻找合适的联系方式。
@@ -84,13 +84,13 @@ export default async function GetInvolvedPage({
           <Card title="Attend the Vigil">
             Join the Candlelight Memorial &amp; Solidarity Vigil on Saturday, December
             12, 3&ndash;5 PM at Richmond Public Library Plaza. Bring an LED candle.{" "}
-            <Link href={`${base}/vigil`} className="font-medium underline">
+            <Link href={`${base}/vigil`} className="font-medium text-primary underline">
               Event details →
             </Link>
           </Card>
           <Card title="Share Verified Information">
             Misinformation spreads quickly after incidents like this. Share the{" "}
-            <Link href={`${base}/timeline`} className="font-medium underline">
+            <Link href={`${base}/timeline`} className="font-medium text-primary underline">
               sourced timeline
             </Link>{" "}
             on this site rather than unverified posts, and always check claims against
@@ -110,7 +110,7 @@ export default async function GetInvolvedPage({
             want to see the investigation and prosecution proceed transparently and
             fairly, consider writing to your local and state/provincial representatives
             expressing that view.{" "}
-            <Link href={`/${locale}/contact`} className="font-medium underline">
+            <Link href={`/${locale}/contact`} className="font-medium text-primary underline">
               Contact us
             </Link>{" "}
             if you&apos;d like help finding the right contacts.

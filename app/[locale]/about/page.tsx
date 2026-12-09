@@ -54,7 +54,7 @@ export default async function AboutPage({
         <Section eyebrow="本会纲领" title="以纲领治会">
           <p className="max-w-2xl text-foreground/70">
             本会以纲领为治理依据 &mdash; 通过于2026年12月2日 &mdash; 明确了我们的宗旨、价值观、主要工作，以及我们如何实行不依赖任何个人的集体治理。{" "}
-            <Link href={`/${locale}/about/constitution`} className="font-medium underline">
+            <Link href={`/${locale}/about/constitution`} className="font-medium text-primary underline">
               阅读纲领摘要 →
             </Link>
           </p>
@@ -120,7 +120,7 @@ export default async function AboutPage({
           APV is governed by our founding charter (纲领) &mdash; adopted December 2,
           2026 &mdash; which sets out our mission, values, main areas of work, and how
           we govern ourselves collectively, without depending on any one individual.{" "}
-          <Link href={`/${locale}/about/constitution`} className="font-medium underline">
+          <Link href={`/${locale}/about/constitution`} className="font-medium text-primary underline">
             Read a summary of our charter →
           </Link>
         </p>

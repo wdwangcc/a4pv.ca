@@ -27,7 +27,7 @@ export default function TopicNav({ locale, active }: { locale: Locale; active: s
   ];
 
   return (
-    <div className="border-b border-black/10 bg-black/[0.02]">
+    <div className="border-b border-black/10 bg-surface-muted">
       <nav className="mx-auto flex max-w-5xl gap-6 overflow-x-auto px-6 py-3 text-sm">
         {tabs.map((tab) => (
           <Link
@@ -35,8 +35,8 @@ export default function TopicNav({ locale, active }: { locale: Locale; active: s
             href={tab.href}
             className={
               tab.href === active
-                ? "whitespace-nowrap font-semibold text-foreground"
-                : "whitespace-nowrap text-foreground/60 hover:text-foreground"
+                ? "whitespace-nowrap border-b-2 border-primary pb-1 font-semibold text-primary"
+                : "whitespace-nowrap border-b-2 border-transparent pb-1 text-foreground/60 hover:text-primary"
             }
           >
             {tab.label}

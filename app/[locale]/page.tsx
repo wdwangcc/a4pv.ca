@@ -38,7 +38,7 @@ export default async function Home({
       <>
         <Link
           href={`/${locale}/jacky-liang`}
-          className="block bg-foreground px-6 py-3 text-center text-sm font-medium text-background transition hover:opacity-90"
+          className="block bg-primary px-6 py-3 text-center text-sm font-medium text-white transition hover:bg-primary-dark"
         >
           近期活动：为梁杰财举行的烛光悼念与声援活动 &middot;
           12月12日（周六）下午3&ndash;5点，列治文图书馆广场 &middot; 了解详情 →
@@ -57,7 +57,7 @@ export default async function Home({
           <div className="flex justify-center gap-4">
             <Link
               href={`/${locale}/donate`}
-              className="rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition hover:opacity-90"
+              className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-white transition hover:bg-primary-dark"
             >
               立即捐助
             </Link>
@@ -86,7 +86,7 @@ export default async function Home({
           <p className="max-w-2xl text-foreground/70">
             认同协会理念，即可免费加入会员。无论是担任义工、捐助，还是帮忙传播理念，都能帮助我们把民声化为行动。
             {" "}
-            <Link href={`/${locale}/contact`} className="font-medium underline">
+            <Link href={`/${locale}/contact`} className="font-medium text-primary underline">
               联系我们
             </Link>
             ，了解如何参与。
@@ -100,7 +100,7 @@ export default async function Home({
     <>
       <Link
         href={`/${locale}/jacky-liang`}
-        className="block bg-foreground px-6 py-3 text-center text-sm font-medium text-background transition hover:opacity-90"
+        className="block bg-primary px-6 py-3 text-center text-sm font-medium text-white transition hover:bg-primary-dark"
       >
         Upcoming: Candlelight Memorial &amp; Solidarity Vigil for Jacky Liang &middot;
         Sat Dec 12, 3&ndash;5 PM, Richmond Public Library Plaza &middot; Learn more →
@@ -121,7 +121,7 @@ export default async function Home({
         <div className="flex justify-center gap-4">
           <Link
             href={`/${locale}/donate`}
-            className="rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition hover:opacity-90"
+            className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-white transition hover:bg-primary-dark"
           >
             Donate Now
           </Link>
@@ -156,7 +156,7 @@ export default async function Home({
           Membership is free for anyone who agrees with our charter. Whether you
           volunteer your time, donate, or spread the word, you can help us turn
           voices into action.{" "}
-          <Link href={`/${locale}/contact`} className="font-medium underline">
+          <Link href={`/${locale}/contact`} className="font-medium text-primary underline">
             Get in touch
           </Link>{" "}
           to find out how to get started.

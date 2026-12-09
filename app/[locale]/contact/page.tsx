@@ -35,7 +35,7 @@ export default async function ContactPage({
             </p>
             <p className="text-foreground/70">
               邮箱：{" "}
-              <a href="mailto:info@a4pv.ca" className="font-medium underline">
+              <a href="mailto:info@a4pv.ca" className="font-medium text-primary underline">
                 info@a4pv.ca
               </a>
             </p>
@@ -62,7 +62,7 @@ export default async function ContactPage({
             />
             <button
               type="submit"
-              className="rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition hover:opacity-90"
+              className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-white transition hover:bg-primary-dark"
             >
               发送留言
             </button>
@@ -86,7 +86,7 @@ export default async function ContactPage({
           </p>
           <p className="text-foreground/70">
             Email:{" "}
-            <a href="mailto:info@a4pv.ca" className="font-medium underline">
+            <a href="mailto:info@a4pv.ca" className="font-medium text-primary underline">
               info@a4pv.ca
             </a>
           </p>
@@ -113,7 +113,7 @@ export default async function ContactPage({
           />
           <button
             type="submit"
-            className="rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition hover:opacity-90"
+            className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-white transition hover:bg-primary-dark"
           >
             Send Message
           </button>

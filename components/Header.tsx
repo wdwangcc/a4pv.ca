@@ -15,7 +15,7 @@ export default function Header({ locale }: { locale: Locale }) {
   ];
 
   return (
-    <header className="border-b border-black/10 bg-background">
+    <header className="border-b-2 border-accent bg-background">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-4">
         <Link href={`/${locale}`} className="flex items-center gap-2">
           <Image src="/logo.png" alt="Action for Public Voice" width={160} height={89} priority />
@@ -25,14 +25,14 @@ export default function Header({ locale }: { locale: Locale }) {
             <Link
               key={link.href}
               href={link.href}
-              className="text-foreground/70 transition hover:text-foreground"
+              className="text-foreground/70 transition hover:text-primary"
             >
               {link.label}
             </Link>
           ))}
           <Link
             href={`/${locale}/donate`}
-            className="rounded-full bg-foreground px-4 py-2 text-background transition hover:opacity-90"
+            className="rounded-full bg-primary px-4 py-2 text-white transition hover:bg-primary-dark"
           >
             {t.nav.donate}
           </Link>

@@ -172,7 +172,7 @@ export default async function TimelinePage({
           <ol className="relative flex flex-col gap-8 border-l border-black/10 pl-6">
             {timeline.map((entry) => (
               <li key={entry.date} className="relative">
-                <span className="absolute -left-[1.6rem] top-1 h-2.5 w-2.5 rounded-full bg-foreground" />
+                <span className="absolute -left-[1.6rem] top-1 h-2.5 w-2.5 rounded-full bg-primary" />
                 <p className="mb-1 text-sm font-semibold text-foreground/50">{entry.date}</p>
                 <p className="mb-1 text-foreground/80">{entry.event}</p>
                 <p className="text-xs text-foreground/40">来源：{entry.source}</p>
@@ -223,7 +223,7 @@ export default async function TimelinePage({
         <ol className="relative flex flex-col gap-8 border-l border-black/10 pl-6">
           {timeline.map((entry) => (
             <li key={entry.date} className="relative">
-              <span className="absolute -left-[1.6rem] top-1 h-2.5 w-2.5 rounded-full bg-foreground" />
+              <span className="absolute -left-[1.6rem] top-1 h-2.5 w-2.5 rounded-full bg-primary" />
               <p className="mb-1 text-sm font-semibold text-foreground/50">{entry.date}</p>
               <p className="mb-1 text-foreground/80">{entry.event}</p>
               <p className="text-xs text-foreground/40">Source: {entry.source}</p>

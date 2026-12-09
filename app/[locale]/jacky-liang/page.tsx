@@ -66,7 +66,7 @@ export default async function JackyLiangTopicPage({
             <p>
               此案在北美引发强烈反响，包括数千人跨越布鲁克林大桥的游行、多个城市的悼念活动，以及为其家人发起的社区筹款。详见
               {" "}
-              <Link href={`${base}/timeline`} className="font-medium underline">
+              <Link href={`${base}/timeline`} className="font-medium text-primary underline">
                 完整时间线
               </Link>
               。
@@ -78,19 +78,19 @@ export default async function JackyLiangTopicPage({
           <div className="grid gap-6 sm:grid-cols-3">
             <Card title="时间线与新闻">
               有据可查的事件记录，从袭击发生到最新的法庭程序。{" "}
-              <Link href={`${base}/timeline`} className="font-medium underline">
+              <Link href={`${base}/timeline`} className="font-medium text-primary underline">
                 查看时间线 →
               </Link>
             </Card>
             <Card title="12月12日列治文悼念活动">
               参加我们在列治文举行的本地烛光悼念与声援活动。{" "}
-              <Link href={`${base}/vigil`} className="font-medium underline">
+              <Link href={`${base}/vigil`} className="font-medium text-primary underline">
                 查看活动详情 →
               </Link>
             </Card>
             <Card title="如何参与">
               支持家属、参加活动、联系官员的多种方式。{" "}
-              <Link href={`${base}/get-involved`} className="font-medium underline">
+              <Link href={`${base}/get-involved`} className="font-medium text-primary underline">
                 参与方式 →
               </Link>
             </Card>
@@ -162,7 +162,7 @@ export default async function JackyLiangTopicPage({
             The case has drawn a large response across North America, including a
             march of thousands across the Brooklyn Bridge, vigils in multiple cities,
             and a community fundraiser for the family. See the{" "}
-            <Link href={`${base}/timeline`} className="font-medium underline">
+            <Link href={`${base}/timeline`} className="font-medium text-primary underline">
               full timeline
             </Link>{" "}
             for a detailed, sourced account.
@@ -175,19 +175,19 @@ export default async function JackyLiangTopicPage({
           <Card title="Timeline & News">
             A sourced, chronological record of the case, from the attack through the
             latest court proceedings.{" "}
-            <Link href={`${base}/timeline`} className="font-medium underline">
+            <Link href={`${base}/timeline`} className="font-medium text-primary underline">
               View timeline →
             </Link>
           </Card>
           <Card title="Richmond Vigil, Dec 12">
             Join our local candlelight memorial and solidarity vigil in Richmond, BC.{" "}
-            <Link href={`${base}/vigil`} className="font-medium underline">
+            <Link href={`${base}/vigil`} className="font-medium text-primary underline">
               Event details →
             </Link>
           </Card>
           <Card title="How to Help">
             Ways to support the family, attend the vigil, and contact officials.{" "}
-            <Link href={`${base}/get-involved`} className="font-medium underline">
+            <Link href={`${base}/get-involved`} className="font-medium text-primary underline">
               Get involved →
             </Link>
           </Card>

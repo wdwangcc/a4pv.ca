@@ -11,7 +11,7 @@ export default function Section({ title, eyebrow, children, className }: Section
   return (
     <section className={`mx-auto max-w-5xl px-6 py-16 ${className ?? ""}`}>
       {eyebrow && (
-        <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-foreground/50">
+        <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-primary">
           {eyebrow}
         </p>
       )}

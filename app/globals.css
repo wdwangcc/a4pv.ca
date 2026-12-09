@@ -2,21 +2,30 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #211a16;
+
+  /* Brand palette, drawn from the APV logo: maple-leaf red, flame orange/gold, and the silver "V" */
+  --color-brand-red: #a4120a;
+  --color-brand-red-dark: #6e0c06;
+  --color-brand-orange: #d9661a;
+  --color-brand-gold: #c99a1f;
+  --color-brand-gold-light: #f2e2b1;
+  --color-brand-steel: #5b6670;
+
+  --surface-muted: #fdf7ef;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary: var(--color-brand-red);
+  --color-primary-dark: var(--color-brand-red-dark);
+  --color-accent: var(--color-brand-gold);
+  --color-accent-light: var(--color-brand-gold-light);
+  --color-steel: var(--color-brand-steel);
+  --color-surface-muted: var(--surface-muted);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
