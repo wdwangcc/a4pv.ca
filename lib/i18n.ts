@@ -11,7 +11,6 @@ export const ui = {
     nav: {
       about: "About",
       programs: "Programs",
-      jackyLiang: "Justice for Jacky Liang",
       news: "News",
       contact: "Contact",
       donate: "Donate",
@@ -29,7 +28,6 @@ export const ui = {
     nav: {
       about: "关于我们",
       programs: "工作内容",
-      jackyLiang: "为梁杰财伸张正义",
       news: "新闻动态",
       contact: "联系我们",
       donate: "捐助我们",

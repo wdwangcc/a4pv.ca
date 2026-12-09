@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Section from "@/components/Section";
 import Card from "@/components/Card";
 import { locales, type Locale } from "@/lib/i18n";
@@ -33,7 +34,12 @@ export default async function ProgramsPage({
         </p>
         <div className="grid gap-6 sm:grid-cols-2">
           <Card title="1. 爱心互助">
-            在自愿和力所能及的情况下，协助居民会员解决实际困难；居民遭遇不公时，组织力量予以协助。
+            在自愿和力所能及的情况下，协助居民会员解决实际困难；居民遭遇不公时，组织力量予以协助。近期实例：
+            {" "}
+            <Link href={`/${locale}/jacky-liang`} className="font-medium text-primary underline">
+              为梁杰财伸张正义专题
+            </Link>
+            。
           </Card>
           <Card title="2. 社区之声">收集居民诉求，把重要议题提交政府。</Card>
           <Card title="3. 市政之窗">
@@ -57,7 +63,11 @@ export default async function ProgramsPage({
       <div className="grid gap-6 sm:grid-cols-2">
         <Card title="1. Mutual Aid">
           Helping member residents with real difficulties, within our means; and
-          organizing support when members face injustice.
+          organizing support when members face injustice. Current example:{" "}
+          <Link href={`/${locale}/jacky-liang`} className="font-medium text-primary underline">
+            Justice for Jacky Liang
+          </Link>
+          .
         </Card>
         <Card title="2. Community Voice">
           Collecting residents&apos; concerns and bringing important issues to

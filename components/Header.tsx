@@ -10,7 +10,6 @@ export default function Header({ locale }: { locale: Locale }) {
   const navLinks = [
     { href: `/${locale}/about`, label: t.nav.about },
     { href: `/${locale}/programs`, label: t.nav.programs },
-    { href: `/${locale}/jacky-liang`, label: t.nav.jackyLiang },
     { href: `/${locale}/news`, label: t.nav.news },
     { href: `/${locale}/contact`, label: t.nav.contact },
   ];
