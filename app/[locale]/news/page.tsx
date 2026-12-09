@@ -27,16 +27,6 @@ const POSTS = {
         "Our community hub on the killing of Jacky Jie Cai Liang — background, a sourced timeline, our Dec 12 Richmond vigil, and verified ways to get involved.",
       href: "jacky-liang",
     },
-    {
-      title: "Welcome to our new website",
-      date: "2026-01-01",
-      excerpt: "We're excited to launch our new site to better share our work with you.",
-    },
-    {
-      title: "Volunteer appreciation event recap",
-      date: "2025-11-15",
-      excerpt: "Thank you to everyone who joined us to celebrate our volunteers this year.",
-    },
   ],
   zh: [
     {
@@ -45,16 +35,6 @@ const POSTS = {
       excerpt:
         "我们关于梁杰财遇害事件的专题页面 — 背景介绍、有据可查的时间线、12月12日列治文悼念活动，以及经核实的参与方式。",
       href: "jacky-liang",
-    },
-    {
-      title: "欢迎访问我们的新网站",
-      date: "2026-01-01",
-      excerpt: "我们很高兴推出新网站，与您分享我们的工作。",
-    },
-    {
-      title: "义工感谢活动回顾",
-      date: "2025-11-15",
-      excerpt: "感谢今年所有参加义工感谢活动的朋友们。",
     },
   ],
 } as const;
