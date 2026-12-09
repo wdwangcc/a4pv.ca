@@ -9,6 +9,9 @@ export default function Footer() {
           <Link href="/about" className="hover:text-foreground">
             About
           </Link>
+          <Link href="/about/constitution" className="hover:text-foreground">
+            Our Charter
+          </Link>
           <Link href="/programs" className="hover:text-foreground">
             Programs
           </Link>
