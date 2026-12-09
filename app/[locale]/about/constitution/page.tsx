@@ -203,48 +203,43 @@ export default async function ConstitutionPage({
     <>
       <section className="mx-auto max-w-5xl px-6 pt-12 pb-6 text-center">
         <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-foreground/50">
-          Governance &middot; 组织文件
+          Governance
         </p>
         <h1 className="mb-3 text-3xl font-bold tracking-tight sm:text-4xl">
-          民声行动会纲领
-        </h1>
-        <h2 className="mb-4 text-xl font-semibold text-foreground/80 sm:text-2xl">
           Our Charter
-        </h2>
+        </h1>
         <p className="mx-auto max-w-2xl text-foreground/70">
-          Adopted December 2, 2026. This page summarizes the full charter (纲领) of
-          Action for Public Voice Association (民声行动会 / APV) in plain language,
-          bilingually. The charter itself, together with our bylaws (章程), governs
-          the organization.
+          Adopted December 2, 2026. This page summarizes the full charter of Action
+          for Public Voice Association (APV) in plain language. The charter itself,
+          together with our bylaws, governs the organization.
         </p>
       </section>
 
-      <Section eyebrow="I. 总则 &middot; General" title="Name, Nature & Purpose">
+      <Section eyebrow="I. General" title="Name, Nature & Purpose">
         <div className="max-w-2xl space-y-3 text-foreground/70">
           <p>
-            <strong>Name:</strong> 民声行动会, registered in BC as Action for Public
-            Voice Association, known day-to-day as Action for Public Voice (APV).
+            <strong>Name:</strong> Registered in BC as Action for Public Voice
+            Association, known day-to-day as Action for Public Voice (APV).
           </p>
           <p>
             <strong>Nature:</strong> An independent, non-profit community civic
             organization.
           </p>
           <p>
-            <strong>Purpose (宗旨):</strong> Gather public voice, earn trust, work
-            together, build community &mdash; 汇聚民声，赢得信任，齐心协力，共建社区.
+            <strong>Purpose:</strong> Gather public voice, earn trust, work together,
+            build community.
           </p>
           <p>
-            <strong>Vision (愿景):</strong> Build a community with warmth, strength,
-            and a sense of responsibility.
+            <strong>Vision:</strong> Build a community with warmth, strength, and a
+            sense of responsibility.
           </p>
           <p>
-            <strong>Motto (口号):</strong> Turning Voices into Action &middot;
-            汇聚民声，付诸行动.
+            <strong>Motto:</strong> Turning Voices into Action.
           </p>
         </div>
       </Section>
 
-      <Section eyebrow="II. 立场 &middot; Position" title="Independent & Rooted in Canada">
+      <Section eyebrow="II. Position" title="Independent & Rooted in Canada">
         <div className="max-w-2xl space-y-3 text-foreground/70">
           <p>
             <strong>Independence & cooperation:</strong> Not affiliated with or
@@ -272,49 +267,49 @@ export default async function ConstitutionPage({
         </div>
       </Section>
 
-      <Section eyebrow="III. 核心价值 &middot; Core Values" title="What Guides Us">
+      <Section eyebrow="III. Core Values" title="What Guides Us">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <Card title="行动 Action">
+          <Card title="Action">
             Actions matter more than words &mdash; once we agree with the charter, we
             act on it.
           </Card>
-          <Card title="包容 Inclusion">
+          <Card title="Inclusion">
             Seek common ground, respect differences, don&apos;t let disagreement
             damage community ties.
           </Card>
-          <Card title="正义 Justice">
+          <Card title="Justice">
             Stand up in the face of injustice and uphold fairness.
           </Card>
-          <Card title="责任 Responsibility">
+          <Card title="Responsibility">
             Take ownership, act proactively, and be accountable to community and
             members.
           </Card>
         </div>
       </Section>
 
-      <Section eyebrow="IV. 主要工作 &middot; Main Work" title="Mutual Aid is the Foundation">
+      <Section eyebrow="IV. Main Work" title="Mutual Aid is the Foundation">
         <p className="mb-6 max-w-2xl text-foreground/70">
           Mutual aid builds trust; trust builds public opinion; public opinion builds
-          power &mdash; 有互助才有信任，有信任才有民意，有民意才有力量.
+          power.
         </p>
         <div className="grid gap-6 sm:grid-cols-2">
-          <Card title="1. 爱心互助 Mutual Aid">
+          <Card title="1. Mutual Aid">
             Voluntarily help member residents with real difficulties, within our
             means; organize support when members face injustice.
           </Card>
-          <Card title="2. 社区之声 Community Voice">
+          <Card title="2. Community Voice">
             Collect residents&apos; concerns and bring important issues to
             government.
           </Card>
-          <Card title="3. 市政之窗 Civic Watch">
+          <Card title="3. Civic Watch">
             Track issues until government responds; track elected officials and
             candidates&apos; records and promises as a reference for elections.
           </Card>
-          <Card title="4. 社区活动 Community Activities">
+          <Card title="4. Community Activities">
             Public-benefit activities, community service, neighborhood gatherings,
-            cultural exchange, and public forums (百家讲坛).
+            cultural exchange, and public forums.
           </Card>
-          <Card title="5. 人才培养与接力 Talent & Succession">
+          <Card title="5. Talent & Succession">
             Discover talent through mutual aid, develop it through action, and put it
             forward in elections. Help members understand local political institutions
             and public affairs; participate in elections and consultations; support
@@ -325,7 +320,7 @@ export default async function ConstitutionPage({
         </div>
       </Section>
 
-      <Section eyebrow="V. 会员 &middot; Membership" title="Joining & Member Rights">
+      <Section eyebrow="V. Membership" title="Joining & Member Rights">
         <div className="max-w-2xl space-y-3 text-foreground/70">
           <p>
             <strong>Joining:</strong> Anyone who agrees with APV&apos;s mission may
@@ -338,12 +333,12 @@ export default async function ConstitutionPage({
           </p>
           <p className="text-sm text-foreground/50">
             Further detail on member rights and duties is set out in APV&apos;s
-            bylaws (章程).
+            bylaws.
           </p>
         </div>
       </Section>
 
-      <Section eyebrow="VI. 决策 &middot; Governance" title="How We Govern Ourselves">
+      <Section eyebrow="VI. Governance" title="How We Govern Ourselves">
         <div className="max-w-2xl space-y-3 text-foreground/70">
           <p>
             <strong>Principle:</strong> Governance is institution-based, not
@@ -354,16 +349,16 @@ export default async function ConstitutionPage({
           </p>
           <p>
             <strong>General Members&apos; Assembly:</strong> The highest authority;
-            elects the Board of Directors (理事).
+            elects the Board of Directors.
           </p>
           <p>
-            <strong>Board of Directors (理事会):</strong> All directors together;
-            elects the Standing Directors (常务理事) per the bylaws.
+            <strong>Board of Directors:</strong> All directors together; elects the
+            Standing Directors per the bylaws.
           </p>
           <p>
-            <strong>Standing Executive Committee (常务理事会):</strong> The
-            day-to-day decision-making body, chaired by the President (理事长); a
-            majority of standing directors must be present to vote.
+            <strong>Standing Executive Committee:</strong> The day-to-day
+            decision-making body, chaired by the President; a majority of standing
+            directors must be present to vote.
           </p>
           <p>
             <strong>Division of decision-making:</strong> The Standing Committee sets
@@ -400,7 +395,7 @@ export default async function ConstitutionPage({
         </div>
       </Section>
 
-      <Section eyebrow="VII. 纪律 &middot; Discipline" title="Code of Conduct">
+      <Section eyebrow="VII. Discipline" title="Code of Conduct">
         <div className="max-w-2xl space-y-3 text-foreground/70">
           <p>
             <strong>Code:</strong> Comply with the law and this charter; do not use
@@ -413,7 +408,7 @@ export default async function ConstitutionPage({
         </div>
       </Section>
 
-      <Section eyebrow="VIII. 经费 &middot; Funding" title="How We Fund Our Work">
+      <Section eyebrow="VIII. Funding" title="How We Fund Our Work">
         <div className="max-w-2xl space-y-3 text-foreground/70">
           <p>
             <strong>Sources:</strong> Voluntary donations and lawful fundraising; APV
@@ -427,7 +422,7 @@ export default async function ConstitutionPage({
         </div>
       </Section>
 
-      <Section eyebrow="IX. 附则 &middot; Supplementary Provisions" title="Adoption & Amendment">
+      <Section eyebrow="IX. Supplementary Provisions" title="Adoption & Amendment">
         <div className="max-w-2xl space-y-3 text-foreground/70">
           <p>
             <strong>Adoption:</strong> This charter was adopted by unanimous consent
@@ -448,7 +443,7 @@ export default async function ConstitutionPage({
           <p>
             <strong>Charter & bylaws:</strong> This charter sets out APV&apos;s
             mission and action framework; detailed rules on membership, elections,
-            recall, and finance follow APV&apos;s bylaws (章程).
+            recall, and finance follow APV&apos;s bylaws.
           </p>
           <p>
             <strong>Interpretation:</strong> This charter is interpreted by the
